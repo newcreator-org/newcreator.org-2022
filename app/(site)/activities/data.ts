@@ -11,6 +11,12 @@ export const CATEGORY_LABELS: Record<ActivityCategory, string> = {
 /** 生成AI活用研修の実施一覧（新しい順） */
 export const ACTIVITIES: Activity[] = [
     {
+        category: "special",
+        title: "高度データ利活用ひとづくりセミナー 生成AI活用ワークショップ（全2回・講師）",
+        school: "いわき市（受託運営：公益財団法人 日本数学検定協会）",
+        date: "2026年10月",
+    },
+    {
         category: "student",
         title: "生成AI×キャリア教育プログラム「社会問題をAIで解決」",
         school: "名古屋市立名古屋商業高等学校",
